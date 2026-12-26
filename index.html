@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>HUNT // BLOOD MOON</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game" aria-label="Hunting game arena"></canvas>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">H</span><div><b>HUNT</b><small>BLOOD MOON</small></div></div>
+    <div class="objective"><span id="missionIndex">01</span><div><b>OBJECTIVE</b><small id="objectiveText">HUNT 12 HOUNDS</small></div></div>
+  </header>
+
+  <div class="hud">
+    <section class="vitals">
+      <div class="portrait"><span></span></div>
+      <div class="meter-wrap"><div class="meter-label"><b>VITALS</b><span id="healthText">100</span></div><div class="health-track"><i id="healthBar"></i></div></div>
+    </section>
+    <section class="weapon">
+      <div class="weapon-name"><span>PRIMARY</span><b id="weaponName">BLOOD RIFLE</b></div>
+      <div class="ammo"><b id="ammo">6</b><span>/ 24</span></div>
+    </section>
+  </div>
+
+  <div class="score-panel"><span>SCORE</span><b id="score">000000</b><div id="combo">x1 COMBO</div></div>
+
+  <div id="crosshair"><i></i><i></i><i></i><i></i></div>
+
+  <div id="startScreen" class="overlay">
+    <div class="hunt-card">
+      <p class="eyebrow">NIGHT 01 // RED VALLEY</p>
+      <h1>HUNT</h1>
+      <h2>BLOOD MOON</h2>
+      <p class="brief">The hunting season has begun. Track the hounds,<br/>survive the pack, and leave no tracks.</p>
+      <button id="startButton">BEGIN THE HUNT <span>›</span></button>
+      <div class="controls"><span>WASD <b>MOVE</b></span><span>Mouse <b>AIM</b></span><span>Click <b>SHOOT</b></span><span>R <b>RELOAD</b></span></div>
+    </div>
+  </div>
+
+  <div id="endScreen" class="overlay hidden">
+    <div class="hunt-card end-card">
+      <p class="eyebrow">HUNT CONCLUDED</p>
+      <h1 id="endTitle">TRACK LOST</h1>
+      <p class="brief"><span id="endKills">0</span> hounds hunted // score <span id="endScore">0</span></p>
+      <button id="restartButton">HUNT AGAIN <span>›</span></button>
+    </div>
+  </div>
+
+  <div class="touch-controls">
+    <div id="joystick"><div id="stick"></div></div>
+    <button id="shootButton">FIRE</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
